@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/Backend/" />
+  <Folder Name="/Backend/Core/">
+    <Project Path="RealTimeChat.Application/RealTimeChat.Application.csproj" />
+    <Project Path="RealTimeChat.Domain/RealTimeChat.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Backend/Infrastructure/">
+    <Project Path="RealTimeChat.Infrastructure.Persistence/RealTimeChat.Infrastructure.Persistence.csproj" />
+    <Project Path="RealTimeChat.Infrastructure.SignalR/RealTimeChat.Infrastructure.SignalR.csproj" />
+  </Folder>
+  <Folder Name="/Backend/Presentation/">
+    <Project Path="RealTimeChat.Api/RealTimeChat.Api.csproj" Id="704d2ac7-6b87-4924-afa6-b9cfc2882b09" />
+  </Folder>
+  <Folder Name="/Client/">
+    <Project Path="RealTimeChat.Client.Core/RealTimeChat.Client.Core.csproj" />
+    <Project Path="RealTimeChat.Client.Infrastructure/RealTimeChat.Client.Infrastructure.csproj" />
+    <Project Path="RealTimeChat/RealTimeChat.Client.WPF.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="RealTimeChat.Contracts/RealTimeChat.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+</Solution>
